@@ -1,0 +1,5 @@
+/build/
+*.dll
+
+unicode.ini
+unicode-bridge.log
